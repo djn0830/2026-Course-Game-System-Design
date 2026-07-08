@@ -1,0 +1,24 @@
+CampusRPG 启动入口错误修复说明
+
+已修复错误：
+“无法定位程序输入点 DrawTextW”
+
+原因：旧版 EXE 的 Windows API 导入表把 DrawTextW 和 FillRect 错误地归到了 gdi32.dll。
+这两个函数实际属于 user32.dll，因此 Windows 在启动阶段直接报错。
+
+本版已经重新链接：
+- DrawTextW -> user32.dll
+- FillRect  -> user32.dll
+- 其余 GDI 绘图函数继续从 gdi32.dll 导入
+
+同时重新生成：
+- CampusRPG.exe
+- CampusRPGServer.exe
+
+使用方法：
+1. 完整解压整个 ZIP。
+2. 双击 CampusRPG.exe。
+3. 不要继续使用旧文件夹里的同名 EXE。
+4. 如需网络排行，双击 Start_Server_And_Game.bat。
+
+本修复保留原有 20 任务循环、NPC 对话、大地图、仓库、商店、竞技场和音乐功能。

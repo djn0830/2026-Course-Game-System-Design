@@ -1,0 +1,18 @@
+CampusRPG 最终提交版运行说明
+
+1. 完整解压整个 ZIP。
+2. 不要把 CampusRPG.exe 单独拖到桌面。
+3. 直接双击 CampusRPG.exe。
+4. 需要排行榜时，双击 Start_Server_And_Game.bat。
+
+竞技场新操作：
+- 进入竞技场入口后先进入关卡页面。
+- 鼠标选择已解锁关卡，再点击“进入所选关卡”。
+- R：重玩本关
+- N：胜利后进入下一关
+- B：胜利后直接回校园
+
+重要目录必须保留：
+assets\audio
+assets\sprites
+assets\ui

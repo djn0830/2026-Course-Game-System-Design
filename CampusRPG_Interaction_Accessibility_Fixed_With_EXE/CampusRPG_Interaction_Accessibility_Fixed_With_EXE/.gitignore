@@ -1,0 +1,11 @@
+build/
+build-*/
+out/
+.cache/
+.vscode/
+.vs/
+.idea/
+data/*.db
+data/*.db-*
+data/*.csv
+*.log

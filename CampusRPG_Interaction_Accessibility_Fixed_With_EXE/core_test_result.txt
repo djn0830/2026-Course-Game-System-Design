@@ -1,0 +1,1 @@
+All CampusRPG core tests passed.

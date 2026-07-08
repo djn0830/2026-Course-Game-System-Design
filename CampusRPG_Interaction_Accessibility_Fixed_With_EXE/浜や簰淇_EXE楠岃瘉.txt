@@ -1,0 +1,19 @@
+CampusRPG.exe PE/import validation
+/mnt/data/CampusRPG_Interaction_Accessibility_Fixed_With_EXE/CampusRPG.exe: PE32+ executable for MS Windows 6.00 (GUI), x86-64, 4 sections
+
+	DLL Name: KERNEL32.dll
+	DLL Name: USER32.dll
+	DLL Name: GDI32.dll
+	DLL Name: MSIMG32.dll
+	DLL Name: WINMM.dll
+	DLL Name: WS2_32.dll
+
+Patched interaction constants from disassembly:
+   140004d8f:	81 fa 44 1a 00 00    	cmp    $0x1a44,%edx
+   140004d95:	41 b8 44 1a 00 00    	mov    $0x1a44,%r8d
+   140006891:	41 81 fe 44 1a 00 00 	cmp    $0x1a44,%r14d
+   14000a667:	41 81 f8 44 1a 00 00 	cmp    $0x1a44,%r8d
+   14000a66e:	41 b9 44 1a 00 00    	mov    $0x1a44,%r9d
+   1400185d5:	41 81 f8 44 1a 00 00 	cmp    $0x1a44,%r8d
+   1400185dc:	41 b9 44 1a 00 00    	mov    $0x1a44,%r9d
+   140005403:	81 fd 39 1c 00 00    	cmp    $0x1c39,%ebp

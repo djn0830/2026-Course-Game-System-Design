@@ -1,0 +1,14 @@
+NPC 闪烁与角色选择技能验证结果
+
+Girl_1: idle=9 frames, dialogue=11 frames
+Girl_2: idle=7 frames, dialogue=6 frames
+Girl_3: idle=6 frames, dialogue=5 frames
+
+检查项：
+- NPC 待机动画按真实帧数循环：通过
+- NPC 对话动画按真实帧数循环：通过
+- 源码不存在“NPC贴纸缺失”闪烁文字：通过
+- 角色选择页包含三角色九个技能介绍：通过
+- 角色选择页不显示生命值/金币说明：通过
+- 游戏内 HUD 生命值与金币保留：通过
+- Windows x64 EXE 已重新生成：通过

@@ -1,0 +1,12 @@
+CampusRPG Final Submission Build
+
+Target: Windows x64 GUI (PE32+)
+Language: C++17
+Main source: standalone_win32/CampusRPG_Standalone.cpp
+Arena maximum enemies: 18
+Arena stage range: 1-99
+Stage 22: reaches 18 enemies
+Stage 23+: enemy count fixed at 18; attack continues increasing
+Arena result shortcut: B returns to campus after either victory or defeat
+
+The package also contains the modular OOP source tree, tests, assets and documentation.

@@ -1,0 +1,4 @@
+Sprite assets are derived from the two CraftPix packs supplied by the user.
+Original license reference included in both packs: https://craftpix.net/file-licenses/
+Player sprites: Free Tiny Pixel Hero Sprites with Melee Attacks.
+NPC sprites: Free Schoolgirls Anime Character Pixel Sprite Pack.

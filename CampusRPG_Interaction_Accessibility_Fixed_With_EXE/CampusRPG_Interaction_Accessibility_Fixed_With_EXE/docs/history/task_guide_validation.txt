@@ -1,0 +1,4 @@
+Task guide cursor clamp validation: PASS
+Dorm task targets checked: 20
+Library task targets checked: 20
+Player/camera scenarios checked: 10

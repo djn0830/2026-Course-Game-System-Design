@@ -1,0 +1,457 @@
+CampusRPG_Standalone.cpp:12:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   12 | __declspec(dllimport) void __stdcall ExitProcess(UINT);
+      |                            ^
+CampusRPG_Standalone.cpp:12:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   12 | __declspec(dllimport) void __stdcall ExitProcess(UINT);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:13:33: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   13 | __declspec(dllimport) HINSTANCE __stdcall GetModuleHandleW(LPCWSTR);
+      |                                 ^
+CampusRPG_Standalone.cpp:13:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   13 | __declspec(dllimport) HINSTANCE __stdcall GetModuleHandleW(LPCWSTR);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:14:30: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   14 | __declspec(dllimport) HANDLE __stdcall CreateThread(LPVOID,SIZE_T,LPTHREAD_START_ROUTINE,LPVOID,DWORD,DWORD*);
+      |                              ^
+CampusRPG_Standalone.cpp:14:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   14 | __declspec(dllimport) HANDLE __stdcall CreateThread(LPVOID,SIZE_T,LPTHREAD_START_ROUTINE,LPVOID,DWORD,DWORD*);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:15:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   15 | __declspec(dllimport) void __stdcall Sleep(DWORD);
+      |                            ^
+CampusRPG_Standalone.cpp:15:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   15 | __declspec(dllimport) void __stdcall Sleep(DWORD);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:16:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   16 | __declspec(dllimport) BOOL __stdcall CloseHandle(HANDLE);
+      |                            ^
+CampusRPG_Standalone.cpp:16:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   16 | __declspec(dllimport) BOOL __stdcall CloseHandle(HANDLE);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:17:30: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   17 | __declspec(dllimport) HANDLE __stdcall CreateFileW(LPCWSTR,DWORD,DWORD,LPVOID,DWORD,DWORD,HANDLE);
+      |                              ^
+CampusRPG_Standalone.cpp:17:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   17 | __declspec(dllimport) HANDLE __stdcall CreateFileW(LPCWSTR,DWORD,DWORD,LPVOID,DWORD,DWORD,HANDLE);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:18:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   18 | __declspec(dllimport) BOOL __stdcall ReadFile(HANDLE,LPVOID,DWORD,DWORD*,LPVOID);
+      |                            ^
+CampusRPG_Standalone.cpp:18:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   18 | __declspec(dllimport) BOOL __stdcall ReadFile(HANDLE,LPVOID,DWORD,DWORD*,LPVOID);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:19:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   19 | __declspec(dllimport) BOOL __stdcall WriteFile(HANDLE,LPCVOID,DWORD,DWORD*,LPVOID);
+      |                            ^
+CampusRPG_Standalone.cpp:19:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   19 | __declspec(dllimport) BOOL __stdcall WriteFile(HANDLE,LPCVOID,DWORD,DWORD*,LPVOID);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:20:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   20 | __declspec(dllimport) BOOL __stdcall CreateDirectoryW(LPCWSTR,LPVOID);
+      |                            ^
+CampusRPG_Standalone.cpp:20:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   20 | __declspec(dllimport) BOOL __stdcall CreateDirectoryW(LPCWSTR,LPVOID);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:21:29: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   21 | __declspec(dllimport) DWORD __stdcall GetFileAttributesW(LPCWSTR);
+      |                             ^
+CampusRPG_Standalone.cpp:21:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   21 | __declspec(dllimport) DWORD __stdcall GetFileAttributesW(LPCWSTR);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:22:33: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   22 | __declspec(dllimport) ULONGLONG __stdcall GetTickCount64(void);
+      |                                 ^
+CampusRPG_Standalone.cpp:22:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   22 | __declspec(dllimport) ULONGLONG __stdcall GetTickCount64(void);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:23:29: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   23 | __declspec(dllimport) DWORD __stdcall GetModuleFileNameW(HINSTANCE,LPWSTR,DWORD);
+      |                             ^
+CampusRPG_Standalone.cpp:23:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   23 | __declspec(dllimport) DWORD __stdcall GetModuleFileNameW(HINSTANCE,LPWSTR,DWORD);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:24:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   24 | __declspec(dllimport) BOOL __stdcall SetCurrentDirectoryW(LPCWSTR);
+      |                            ^
+CampusRPG_Standalone.cpp:24:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   24 | __declspec(dllimport) BOOL __stdcall SetCurrentDirectoryW(LPCWSTR);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:25:30: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   25 | __declspec(dllimport) HANDLE __stdcall FindFirstFileW(LPCWSTR,WIN32_FIND_DATAW*);
+      |                              ^
+CampusRPG_Standalone.cpp:25:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   25 | __declspec(dllimport) HANDLE __stdcall FindFirstFileW(LPCWSTR,WIN32_FIND_DATAW*);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:26:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   26 | __declspec(dllimport) BOOL __stdcall FindNextFileW(HANDLE,WIN32_FIND_DATAW*);
+      |                            ^
+CampusRPG_Standalone.cpp:26:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   26 | __declspec(dllimport) BOOL __stdcall FindNextFileW(HANDLE,WIN32_FIND_DATAW*);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:27:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   27 | __declspec(dllimport) BOOL __stdcall FindClose(HANDLE);
+      |                            ^
+CampusRPG_Standalone.cpp:27:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   27 | __declspec(dllimport) BOOL __stdcall FindClose(HANDLE);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:28:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   28 | __declspec(dllimport) BOOL __stdcall DeleteFileW(LPCWSTR);
+      |                            ^
+CampusRPG_Standalone.cpp:28:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   28 | __declspec(dllimport) BOOL __stdcall DeleteFileW(LPCWSTR);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:29:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   29 | __declspec(dllimport) BOOL __stdcall FileTimeToLocalFileTime(const FILETIME*,FILETIME*);
+      |                            ^
+CampusRPG_Standalone.cpp:29:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   29 | __declspec(dllimport) BOOL __stdcall FileTimeToLocalFileTime(const FILETIME*,FILETIME*);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:30:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   30 | __declspec(dllimport) BOOL __stdcall FileTimeToSystemTime(const FILETIME*,SYSTEMTIME*);
+      |                            ^
+CampusRPG_Standalone.cpp:30:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   30 | __declspec(dllimport) BOOL __stdcall FileTimeToSystemTime(const FILETIME*,SYSTEMTIME*);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:32:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   32 | __declspec(dllimport) WORD __stdcall RegisterClassExW(const WNDCLASSEXW*);
+      |                            ^
+CampusRPG_Standalone.cpp:32:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   32 | __declspec(dllimport) WORD __stdcall RegisterClassExW(const WNDCLASSEXW*);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:33:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   33 | __declspec(dllimport) HWND __stdcall CreateWindowExW(DWORD,LPCWSTR,LPCWSTR,DWORD,int,int,int,int,HWND,HMENU,HINSTANCE,LPVOID);
+      |                            ^
+CampusRPG_Standalone.cpp:33:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   33 | __declspec(dllimport) HWND __stdcall CreateWindowExW(DWORD,LPCWSTR,LPCWSTR,DWORD,int,int,int,int,HWND,HMENU,HINSTANCE,LPVOID);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:34:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   34 | __declspec(dllimport) BOOL __stdcall ShowWindow(HWND,int);
+      |                            ^
+CampusRPG_Standalone.cpp:34:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   34 | __declspec(dllimport) BOOL __stdcall ShowWindow(HWND,int);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:35:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   35 | __declspec(dllimport) BOOL __stdcall UpdateWindow(HWND);
+      |                            ^
+CampusRPG_Standalone.cpp:35:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   35 | __declspec(dllimport) BOOL __stdcall UpdateWindow(HWND);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:36:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   36 | __declspec(dllimport) int __stdcall GetMessageW(MSG*,HWND,UINT,UINT);
+      |                           ^
+CampusRPG_Standalone.cpp:36:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   36 | __declspec(dllimport) int __stdcall GetMessageW(MSG*,HWND,UINT,UINT);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:37:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   37 | __declspec(dllimport) BOOL __stdcall TranslateMessage(const MSG*);
+      |                            ^
+CampusRPG_Standalone.cpp:37:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   37 | __declspec(dllimport) BOOL __stdcall TranslateMessage(const MSG*);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:38:31: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   38 | __declspec(dllimport) LRESULT __stdcall DispatchMessageW(const MSG*);
+      |                               ^
+CampusRPG_Standalone.cpp:38:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   38 | __declspec(dllimport) LRESULT __stdcall DispatchMessageW(const MSG*);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:39:31: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   39 | __declspec(dllimport) LRESULT __stdcall DefWindowProcW(HWND,UINT,WPARAM,LPARAM);
+      |                               ^
+CampusRPG_Standalone.cpp:39:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   39 | __declspec(dllimport) LRESULT __stdcall DefWindowProcW(HWND,UINT,WPARAM,LPARAM);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:40:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   40 | __declspec(dllimport) void __stdcall PostQuitMessage(int);
+      |                            ^
+CampusRPG_Standalone.cpp:40:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   40 | __declspec(dllimport) void __stdcall PostQuitMessage(int);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:41:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   41 | __declspec(dllimport) BOOL __stdcall InvalidateRect(HWND,const RECT*,BOOL);
+      |                            ^
+CampusRPG_Standalone.cpp:41:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   41 | __declspec(dllimport) BOOL __stdcall InvalidateRect(HWND,const RECT*,BOOL);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:42:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   42 | __declspec(dllimport) HDC __stdcall BeginPaint(HWND,PAINTSTRUCT*);
+      |                           ^
+CampusRPG_Standalone.cpp:42:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   42 | __declspec(dllimport) HDC __stdcall BeginPaint(HWND,PAINTSTRUCT*);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:43:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   43 | __declspec(dllimport) BOOL __stdcall EndPaint(HWND,const PAINTSTRUCT*);
+      |                            ^
+CampusRPG_Standalone.cpp:43:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   43 | __declspec(dllimport) BOOL __stdcall EndPaint(HWND,const PAINTSTRUCT*);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:44:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   44 | __declspec(dllimport) BOOL __stdcall GetClientRect(HWND,RECT*);
+      |                            ^
+CampusRPG_Standalone.cpp:44:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   44 | __declspec(dllimport) BOOL __stdcall GetClientRect(HWND,RECT*);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:45:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   45 | __declspec(dllimport) int __stdcall MessageBoxW(HWND,LPCWSTR,LPCWSTR,UINT);
+      |                           ^
+CampusRPG_Standalone.cpp:45:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   45 | __declspec(dllimport) int __stdcall MessageBoxW(HWND,LPCWSTR,LPCWSTR,UINT);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:46:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   46 | __declspec(dllimport) int __stdcall FrameRect(HDC,const RECT*,HBRUSH);
+      |                           ^
+CampusRPG_Standalone.cpp:46:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   46 | __declspec(dllimport) int __stdcall FrameRect(HDC,const RECT*,HBRUSH);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:47:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   47 | __declspec(dllimport) BOOL __stdcall MessageBeep(UINT);
+      |                            ^
+CampusRPG_Standalone.cpp:47:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   47 | __declspec(dllimport) BOOL __stdcall MessageBeep(UINT);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:48:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   48 | __declspec(dllimport) BOOL __stdcall SetTimer(HWND,ULONG_PTR,UINT,LPVOID);
+      |                            ^
+CampusRPG_Standalone.cpp:48:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   48 | __declspec(dllimport) BOOL __stdcall SetTimer(HWND,ULONG_PTR,UINT,LPVOID);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:49:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   49 | __declspec(dllimport) BOOL __stdcall KillTimer(HWND,ULONG_PTR);
+      |                            ^
+CampusRPG_Standalone.cpp:49:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   49 | __declspec(dllimport) BOOL __stdcall KillTimer(HWND,ULONG_PTR);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:50:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   50 | __declspec(dllimport) BOOL __stdcall PostMessageW(HWND,UINT,WPARAM,LPARAM);
+      |                            ^
+CampusRPG_Standalone.cpp:50:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   50 | __declspec(dllimport) BOOL __stdcall PostMessageW(HWND,UINT,WPARAM,LPARAM);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:51:30: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   51 | __declspec(dllimport) HANDLE __stdcall LoadImageW(HINSTANCE,LPCWSTR,UINT,int,int,UINT);
+      |                              ^
+CampusRPG_Standalone.cpp:51:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   51 | __declspec(dllimport) HANDLE __stdcall LoadImageW(HINSTANCE,LPCWSTR,UINT,int,int,UINT);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:53:30: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   53 | __declspec(dllimport) HBRUSH __stdcall CreateSolidBrush(COLORREF);
+      |                              ^
+CampusRPG_Standalone.cpp:53:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   53 | __declspec(dllimport) HBRUSH __stdcall CreateSolidBrush(COLORREF);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:54:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   54 | __declspec(dllimport) int __stdcall FillRect(HDC,const RECT*,HBRUSH);
+      |                           ^
+CampusRPG_Standalone.cpp:54:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   54 | __declspec(dllimport) int __stdcall FillRect(HDC,const RECT*,HBRUSH);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:55:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   55 | __declspec(dllimport) BOOL __stdcall DeleteObject(HGDIOBJ);
+      |                            ^
+CampusRPG_Standalone.cpp:55:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   55 | __declspec(dllimport) BOOL __stdcall DeleteObject(HGDIOBJ);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:56:32: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   56 | __declspec(dllimport) COLORREF __stdcall SetTextColor(HDC,COLORREF);
+      |                                ^
+CampusRPG_Standalone.cpp:56:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   56 | __declspec(dllimport) COLORREF __stdcall SetTextColor(HDC,COLORREF);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:57:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   57 | __declspec(dllimport) int __stdcall SetBkMode(HDC,int);
+      |                           ^
+CampusRPG_Standalone.cpp:57:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   57 | __declspec(dllimport) int __stdcall SetBkMode(HDC,int);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:58:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   58 | __declspec(dllimport) int __stdcall DrawTextW(HDC,LPCWSTR,int,RECT*,UINT);
+      |                           ^
+CampusRPG_Standalone.cpp:58:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   58 | __declspec(dllimport) int __stdcall DrawTextW(HDC,LPCWSTR,int,RECT*,UINT);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:59:29: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   59 | __declspec(dllimport) HFONT __stdcall CreateFontW(int,int,int,int,int,DWORD,DWORD,DWORD,DWORD,DWORD,DWORD,DWORD,DWORD,LPCWSTR);
+      |                             ^
+CampusRPG_Standalone.cpp:59:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   59 | __declspec(dllimport) HFONT __stdcall CreateFontW(int,int,int,int,int,DWORD,DWORD,DWORD,DWORD,DWORD,DWORD,DWORD,DWORD,LPCWSTR);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:60:31: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   60 | __declspec(dllimport) HGDIOBJ __stdcall SelectObject(HDC,HGDIOBJ);
+      |                               ^
+CampusRPG_Standalone.cpp:60:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   60 | __declspec(dllimport) HGDIOBJ __stdcall SelectObject(HDC,HGDIOBJ);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:61:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   61 | __declspec(dllimport) HPEN __stdcall CreatePen(int,int,COLORREF);
+      |                            ^
+CampusRPG_Standalone.cpp:61:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   61 | __declspec(dllimport) HPEN __stdcall CreatePen(int,int,COLORREF);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:62:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   62 | __declspec(dllimport) BOOL __stdcall MoveToEx(HDC,int,int,POINT*);
+      |                            ^
+CampusRPG_Standalone.cpp:62:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   62 | __declspec(dllimport) BOOL __stdcall MoveToEx(HDC,int,int,POINT*);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:63:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   63 | __declspec(dllimport) BOOL __stdcall LineTo(HDC,int,int);
+      |                            ^
+CampusRPG_Standalone.cpp:63:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   63 | __declspec(dllimport) BOOL __stdcall LineTo(HDC,int,int);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:64:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   64 | __declspec(dllimport) BOOL __stdcall Rectangle(HDC,int,int,int,int);
+      |                            ^
+CampusRPG_Standalone.cpp:64:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   64 | __declspec(dllimport) BOOL __stdcall Rectangle(HDC,int,int,int,int);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:65:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   65 | __declspec(dllimport) BOOL __stdcall RoundRect(HDC,int,int,int,int,int,int);
+      |                            ^
+CampusRPG_Standalone.cpp:65:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   65 | __declspec(dllimport) BOOL __stdcall RoundRect(HDC,int,int,int,int,int,int);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:66:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   66 | __declspec(dllimport) BOOL __stdcall Ellipse(HDC,int,int,int,int);
+      |                            ^
+CampusRPG_Standalone.cpp:66:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   66 | __declspec(dllimport) BOOL __stdcall Ellipse(HDC,int,int,int,int);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:67:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   67 | __declspec(dllimport) int __stdcall SetROP2(HDC,int);
+      |                           ^
+CampusRPG_Standalone.cpp:67:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   67 | __declspec(dllimport) int __stdcall SetROP2(HDC,int);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:68:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   68 | __declspec(dllimport) HDC __stdcall CreateCompatibleDC(HDC);
+      |                           ^
+CampusRPG_Standalone.cpp:68:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   68 | __declspec(dllimport) HDC __stdcall CreateCompatibleDC(HDC);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:69:31: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   69 | __declspec(dllimport) HBITMAP __stdcall CreateCompatibleBitmap(HDC,int,int);
+      |                               ^
+CampusRPG_Standalone.cpp:69:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   69 | __declspec(dllimport) HBITMAP __stdcall CreateCompatibleBitmap(HDC,int,int);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:70:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   70 | __declspec(dllimport) BOOL __stdcall DeleteDC(HDC);
+      |                            ^
+CampusRPG_Standalone.cpp:70:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   70 | __declspec(dllimport) BOOL __stdcall DeleteDC(HDC);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:71:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   71 | __declspec(dllimport) BOOL __stdcall BitBlt(HDC,int,int,int,int,HDC,int,int,DWORD);
+      |                            ^
+CampusRPG_Standalone.cpp:71:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   71 | __declspec(dllimport) BOOL __stdcall BitBlt(HDC,int,int,int,int,HDC,int,int,DWORD);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:72:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   72 | __declspec(dllimport) int __stdcall SaveDC(HDC);
+      |                           ^
+CampusRPG_Standalone.cpp:72:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   72 | __declspec(dllimport) int __stdcall SaveDC(HDC);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:73:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   73 | __declspec(dllimport) BOOL __stdcall RestoreDC(HDC,int);
+      |                            ^
+CampusRPG_Standalone.cpp:73:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   73 | __declspec(dllimport) BOOL __stdcall RestoreDC(HDC,int);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:74:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   74 | __declspec(dllimport) int __stdcall IntersectClipRect(HDC,int,int,int,int);
+      |                           ^
+CampusRPG_Standalone.cpp:74:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   74 | __declspec(dllimport) int __stdcall IntersectClipRect(HDC,int,int,int,int);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:75:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   75 | __declspec(dllimport) BOOL __stdcall TransparentBlt(HDC,int,int,int,int,HDC,int,int,int,int,UINT);
+      |                            ^
+CampusRPG_Standalone.cpp:75:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   75 | __declspec(dllimport) BOOL __stdcall TransparentBlt(HDC,int,int,int,int,HDC,int,int,int,int,UINT);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:77:28: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   77 | __declspec(dllimport) BOOL __stdcall PlaySoundW(LPCWSTR,HANDLE,DWORD);
+      |                            ^
+CampusRPG_Standalone.cpp:77:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   77 | __declspec(dllimport) BOOL __stdcall PlaySoundW(LPCWSTR,HANDLE,DWORD);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:82:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   82 | __declspec(dllimport) int __stdcall WSAStartup(WORD,LPVOID);
+      |                           ^
+CampusRPG_Standalone.cpp:82:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   82 | __declspec(dllimport) int __stdcall WSAStartup(WORD,LPVOID);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:83:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   83 | __declspec(dllimport) int __stdcall WSACleanup(void);
+      |                           ^
+CampusRPG_Standalone.cpp:83:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   83 | __declspec(dllimport) int __stdcall WSACleanup(void);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:84:30: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   84 | __declspec(dllimport) SOCKET __stdcall socket(int,int,int);
+      |                              ^
+CampusRPG_Standalone.cpp:84:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   84 | __declspec(dllimport) SOCKET __stdcall socket(int,int,int);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:85:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   85 | __declspec(dllimport) int __stdcall connect(SOCKET,const SOCKADDR*,int);
+      |                           ^
+CampusRPG_Standalone.cpp:85:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   85 | __declspec(dllimport) int __stdcall connect(SOCKET,const SOCKADDR*,int);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:86:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   86 | __declspec(dllimport) int __stdcall send(SOCKET,const char*,int,int);
+      |                           ^
+CampusRPG_Standalone.cpp:86:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   86 | __declspec(dllimport) int __stdcall send(SOCKET,const char*,int,int);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:87:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   87 | __declspec(dllimport) int __stdcall recv(SOCKET,char*,int,int);
+      |                           ^
+CampusRPG_Standalone.cpp:87:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   87 | __declspec(dllimport) int __stdcall recv(SOCKET,char*,int,int);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:88:27: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   88 | __declspec(dllimport) int __stdcall closesocket(SOCKET);
+      |                           ^
+CampusRPG_Standalone.cpp:88:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   88 | __declspec(dllimport) int __stdcall closesocket(SOCKET);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:89:38: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   89 | __declspec(dllimport) unsigned short __stdcall htons(unsigned short);
+      |                                      ^
+CampusRPG_Standalone.cpp:89:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   89 | __declspec(dllimport) unsigned short __stdcall htons(unsigned short);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:90:37: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+   90 | __declspec(dllimport) unsigned long __stdcall inet_addr(const char*);
+      |                                     ^
+CampusRPG_Standalone.cpp:90:12: warning: __declspec attribute 'dllimport' is not supported [-Wignored-attributes]
+   90 | __declspec(dllimport) unsigned long __stdcall inet_addr(const char*);
+      |            ^~~~~~~~~
+CampusRPG_Standalone.cpp:489:14: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+  489 | static DWORD WINAPI autosaveThread(LPVOID){while(gRunning){Sleep(20000);if(!gRunning)break;if(gPlayer.magic==0x43525049&&gScreen!=SCR_MENU&&gScreen!=SCR_LOAD){saveGame();PostMessageW(gHwnd,WM_APP+1,0,0);}}return 0;}
+      |              ^
+CampusRPG_Standalone.cpp:97:16: note: expanded from macro 'WINAPI'
+   97 | #define WINAPI __stdcall
+      |                ^
+CampusRPG_Standalone.cpp:490:14: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+  490 | static DWORD WINAPI eventThread(LPVOID){int k=0;while(gRunning){Sleep(30000);if(!gRunning)break;if(gPlayer.magic==0x43525049&&gScreen!=SCR_ARENA&&gScreen!=SCR_MENU&&gScreen!=SCR_LOAD){if((k++%2)==0){gPlayer.gold+=25;}else{gPlayer.hp=clampi(gPlayer.hp+15,0,gPlayer.maxHp);}PostMessageW(gHwnd,WM_APP+2,(WPARAM)(k%2),0);}}return 0;}
+      |              ^
+CampusRPG_Standalone.cpp:97:16: note: expanded from macro 'WINAPI'
+   97 | #define WINAPI __stdcall
+      |                ^
+CampusRPG_Standalone.cpp:1717:16: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+ 1717 | static LRESULT CALLBACK WndProc(HWND h,UINT m,WPARAM w,LPARAM l){
+      |                ^
+CampusRPG_Standalone.cpp:96:18: note: expanded from macro 'CALLBACK'
+   96 | #define CALLBACK __stdcall
+      |                  ^
+CampusRPG_Standalone.cpp:1804:17: warning: '__stdcall' calling convention is not supported for this target [-Wignored-attributes]
+ 1804 | extern "C" void WINAPI WinMainCRTStartup(void){int code=mainApp();ExitProcess((UINT)code);} 
+      |                 ^
+CampusRPG_Standalone.cpp:97:16: note: expanded from macro 'WINAPI'
+   97 | #define WINAPI __stdcall
+      |                ^
+148 warnings generated.

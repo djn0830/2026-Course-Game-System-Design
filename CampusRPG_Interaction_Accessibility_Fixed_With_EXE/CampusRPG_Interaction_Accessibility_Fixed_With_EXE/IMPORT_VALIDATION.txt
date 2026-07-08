@@ -1,0 +1,8 @@
+Import validation for CampusRPG.exe
+
+DrawTextW -> USER32.dll : PASS
+FillRect -> USER32.dll : PASS
+TransparentBlt -> MSIMG32.dll : PASS
+PlaySoundW -> WINMM.dll : PASS
+
+Executable: Windows x64 PE32+ GUI

@@ -1,0 +1,13 @@
+CampusRPG 人物贴纸与 NPC 清理验证结果
+
+主角精灵表：30 个 BMP（3 名角色 × 5 个动作 × 左右方向） PASS
+NPC 精灵表：6 个 BMP（3 套学生形象 × Idle/Dialogue） PASS
+主角动作：Idle / Walk / Run / Attack / Hurt PASS
+NPC 地图动画：Idle PASS
+NPC 对话立绘：Dialogue PASS
+旧版 NPC 几何人物函数 drawNpcCharacterFallback：已删除 PASS
+旧版 NPC 对话几何立绘：已删除 PASS
+精灵缺失处理：仅显示贴纸资源缺失提示，不绘制旧人物 PASS
+LoadImageW 导入：PASS
+TransparentBlt / MSIMG32.dll 导入：PASS
+双缓冲 BitBlt 保留：PASS

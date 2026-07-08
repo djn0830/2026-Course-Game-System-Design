@@ -1,0 +1,6 @@
+girl1_idle.bmp: 432x88, frames=9, expected=9, PASS=True
+girl2_idle.bmp: 336x88, frames=7, expected=7, PASS=True
+girl3_idle.bmp: 288x88, frames=6, expected=6, PASS=True
+girl1_dialogue.bmp: 528x88, frames=11, expected=11, PASS=True
+girl2_dialogue.bmp: 288x88, frames=6, expected=6, PASS=True
+girl3_dialogue.bmp: 240x88, frames=5, expected=5, PASS=True

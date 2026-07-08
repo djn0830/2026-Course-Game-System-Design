@@ -1,0 +1,11 @@
+Arena switch validation:
+- Arena UI shows 1 / 2 / 3 enemy switch reminder when enemyCount < 6: PASS
+- Current selected enemy type shown: PASS
+- Keys 1 / 2 / 3 switch enemy type and restart challenge when enemyCount < 6: PASS
+- Pressing currently selected key does not restart challenge: PASS
+- enemyCount >= 6 locks keys 1 / 2 / 3: PASS
+- Lock persists after some of the 6 enemies are defeated because it uses total enemyCount: PASS
+- Six-enemy lock UI reminder present: PASS
+- Windows x64 PE32+ executable rebuilt: PASS
+- DrawTextW / FillRect imported from USER32.dll: PASS
+- C++ warning count: 0

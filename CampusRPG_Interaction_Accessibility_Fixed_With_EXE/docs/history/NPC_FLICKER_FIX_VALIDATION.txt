@@ -1,0 +1,3 @@
+NPC frame bounds: PASS
+Missing-text flicker path removed: PASS
+Frame-0 fallback: PASS

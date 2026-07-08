@@ -1,0 +1,17 @@
+@startuml
+rectangle "SFML GUI Layer\nGameApp + UI" as GUI
+rectangle "Game Business Layer\nGameModel" as GM
+rectangle "Domain Objects\nCharacter / Item / Quest / Enemy / Battle / Shop" as DOMAIN
+database "SQLite\nSave + History + Stats" as DB
+rectangle "Background Threads\nAuto-save + Timed Events" as THREADS
+cloud "TCP Leaderboard Server" as SERVER
+rectangle "TCP Client" as CLIENT
+
+GUI --> GM
+GM --> DOMAIN
+GUI --> DB
+DB --> GM
+THREADS --> GUI : safe event requests
+GUI --> CLIENT
+CLIENT <--> SERVER : TCP/IP
+@enduml

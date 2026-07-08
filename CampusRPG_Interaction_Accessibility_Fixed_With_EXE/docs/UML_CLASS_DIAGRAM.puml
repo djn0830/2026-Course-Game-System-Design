@@ -1,0 +1,91 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+abstract class Item {
+  - id: int
+  - name: string
+  - price: int
+  + type(): ItemType
+  + description(): string
+  + use(Character): UseResult
+}
+class Food
+class Medicine
+class Equipment
+Item <|-- Food
+Item <|-- Medicine
+Item <|-- Equipment
+
+class Character {
+  - data: CharacterRecord
+  + gainExp(amount): int
+  + heal(amount): int
+  + takeDamage(amount): int
+}
+
+class Inventory {
+  - items: unordered_map<int, Stack>
+  + add(Item, count)
+  + use(itemId, Character)
+  + removeOne(itemId)
+}
+Inventory o-- Item
+Character --> Inventory : item effects
+
+class Quest
+class QuestManager
+QuestManager o-- Quest
+
+abstract class Enemy {
+  + takeDamage()
+  + heal()
+  + archetype(): string
+}
+class CampusSlime
+class LabRobot
+class ExamPhantom
+Enemy <|-- CampusSlime
+Enemy <|-- LabRobot
+Enemy <|-- ExamPhantom
+
+class BattleState {
+  - enemy: unique_ptr<Enemy>
+  + playerAttack()
+  + playerSkill()
+  + playerGuard()
+  + enemyTurn()
+  - chooseAI(): AIChoice
+}
+BattleState *-- Enemy
+BattleState --> Character
+
+class Shop
+Shop --> Inventory
+Shop --> Character
+
+class GameModel {
+  - player: Character
+  - inventory: Inventory
+  - quests: QuestManager
+  - shop: Shop
+  - battle: optional<BattleState>
+}
+GameModel *-- Character
+GameModel *-- Inventory
+GameModel *-- QuestManager
+GameModel *-- Shop
+GameModel *-- BattleState
+
+class Database
+class AutoSaveService
+class TimedEventService
+class LeaderboardClient
+class GameApp
+
+GameApp *-- GameModel
+GameApp --> Database
+GameApp --> AutoSaveService
+GameApp --> TimedEventService
+GameApp --> LeaderboardClient
+Database --> GameModel : save/load
+@enduml
